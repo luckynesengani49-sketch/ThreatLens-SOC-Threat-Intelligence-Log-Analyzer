@@ -2,7 +2,7 @@
 
 A web based dashboard that analyzes SSH and web server logs and looks up IP/domain reputation. Built as a portfolio project to demonstrate core SOC analyst skills: log analysis, indicator-of compromise (IOC), triage, risk scoring and MITRE ATT&CK mapping.
 
-![ThreatLens dashboard](docs/screenshots/dashboard.png)
+![ThreatLens dashboard](docs/Screenshots/dashboard.png)
 
 > **Note:** Threat intelligence data in this version is **simulated** for demonstration. The lookup endpoint is structured so real VirusTotal and AbuseIPDB API calls can be added (see [Roadmap](#roadmap)). Log parsing and risk scoring are fully functional.
 
