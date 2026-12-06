@@ -145,7 +145,7 @@ Do not open index.html directly. The page must be served by FastAPI so the api r
 
 ## What I Learned
 
-Replace this section with your own words. Cover things like writing regex for log parsing, how brute-force attacks appear in `auth.log`, mapping activity to MITRE ATT&CK, and building a REST API with FastAPI.
+I have learned to use dashboard to detect sever logs and identify logs from device that are not using our network of 192.168.0.0/24 and how brute force attacks appear in auth.log, auth.csv or .txt file, mapping activity to MITRE ATT&CK.
 
 
 ## Author
